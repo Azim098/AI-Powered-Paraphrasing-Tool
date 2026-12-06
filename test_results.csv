@@ -1,0 +1,11 @@
+Test Number,Original Text,Generated Text,BLEU,ROUGE-1,ROUGE-2,ROUGE-L,Semantic Similarity
+1,Artificial intelligence helps people complete tasks faster.,Artificial intelligence helps people complete tasks faster.,1.0,1.0,1.0,1.0,1.0000001192092896
+2,Machine learning allows computers to learn from data.,Machine learning allows computers to learn from data.,1.0,1.0,1.0,1.0,1.0
+3,Education plays an important role in society.,Education plays an important role in society.,1.0,1.0,1.0,1.0,1.0000001192092896
+4,Technology has changed the way businesses operate.,Technology has changed the way businesses operate.,1.0,1.0,1.0,1.0,1.0000001192092896
+5,Climate change is affecting the environment around the world.,Climate change affects the environment around the world.,0.5911602603314157,0.9411764705882353,0.7999999999999999,0.9411764705882353,0.9734984636306763
+6,Data science helps organizations make better decisions.,Data science helps organizations make better decisions.,1.0,1.0,1.0,1.0,1.0
+7,Online learning provides students with flexible education.,Online learning provides students with flexible education .,1.0,1.0,1.0,1.0,1.0000001192092896
+8,Healthcare technology improves patient care and treatment.,Healthcare technology improves patient care and treatment .,1.0,1.0,1.0,1.0,1.0
+9,Python is a popular programming language used in AI development.,Python is a popular programming language used in AI development .,1.0,1.0,1.0,1.0,1.0
+10,Businesses use data analytics to understand customer behavior.,Businesses use data analytics to understand customer behavior .,1.0,1.0,1.0,1.0,1.0
