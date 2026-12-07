@@ -1,9 +1,3 @@
-
-# ==========================================
-# AI-POWERED PARAPHRASING TOOL
-# Day 4 - Paragraph Paraphrasing
-# ==========================================
-
 # Import required libraries
 import torch
 import nltk
